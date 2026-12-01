@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--
+==========================================================================
+  HOW TO EDIT THIS PORTFOLIO (quick guide for VS Code)
+==========================================================================
+  Search for the word  EDIT  (Ctrl/Cmd + F) to jump to every spot you can
+  change. Each EDIT note shows the FORMAT to follow.
+
+  1. HERO ........ name, role, short intro, quick details   (id="home")
+  2. ABOUT ....... 4 text blocks, facts card and photo      (id="about")
+  3. SKILLS ...... the cards you click                      (id="skills")
+  4. PROJECTS .... copy the commented template card         (id="projects")
+  5. CONTACT ..... email + social links                     (id="contact")
+
+  Pictures go in the  images  folder:
+     images/profile.jpeg -> hero photo + About photo
+     images/green.png    -> green texture used by style.css
+==========================================================================
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Kian Curioso, an Information Technology student and aspiring front-end developer.">
+
+    <title>Kian Curioso | IT Student &amp; Front-End Developer</title>
+
+    <!-- Lets the CSS know JavaScript is available (used for the scroll-reveal effect) -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <!-- ======================= HEADER ======================= -->
+    <header class="site-header" id="top">
+        <nav class="navbar" aria-label="Main">
+            <a href="#home" class="brand">
+                <span class="brand-mark" aria-hidden="true"></span>
+                kian curioso
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-cta">Say hello</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ======================= HOME ======================= -->
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <!-- EDIT: availability badge -->
+                <p class="status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Open to internships and student projects
+                </p>
+
+                <p class="greeting">Hello, I’m</p>
+
+                <!-- EDIT: your name (first line / second line) -->
+                <h1>
+                    <span class="name-line">Kian</span>
+                    <span class="name-line">Curioso.</span>
+                </h1>
+
+                <!-- EDIT: role -->
+                <p class="role">IT student &amp; aspiring front-end developer</p>
+
+                <!-- EDIT: 2 short sentences -->
+                <p class="hero-intro">
+                    I’m a second-year student who designs and builds clean,
+                    responsive websites that feel simple to use. Curious about
+                    how things work, and always learning one more detail.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">See my projects</a>
+                    <a href="#about" class="btn btn-ghost">More about me</a>
+                </div>
+
+                <!-- EDIT: three quick facts (label + value) -->
+                <dl class="hero-details">
+                    <div>
+                        <dt>Studying</dt>
+                        <dd>Information Technology</dd>
+                    </div>
+                    <div>
+                        <dt>Building with</dt>
+                        <dd>HTML, CSS &amp; JavaScript</dd>
+                    </div>
+                    <div>
+                        <dt>Learning</dt>
+                        <dd>React &amp; TypeScript</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="hero-visual">
+                <div class="ring" aria-hidden="true"></div>
+
+                <!-- Hero photo = images/profile.jpeg
+                     The "KC" monogram stays behind it as a fallback:
+                     if the photo can't be found, it removes itself and KC shows. -->
+                <div class="avatar">
+                    <span aria-hidden="true">KC</span>
+                    <img src="images/profile.jpeg" alt="Portrait of Kian Curioso" onerror="this.remove()">
+                </div>
+
+                <span class="chip chip-one" aria-hidden="true">&lt;/&gt;</span>
+                <span class="chip chip-two" aria-hidden="true">CSS</span>
+                <span class="chip chip-three" aria-hidden="true">JS</span>
+            </div>
+        </section>
+
+
+        <!-- ======================= ABOUT ======================= -->
+        <section class="section about" id="about">
+            <div class="section-head">
+                <p class="kicker">About me</p>
+                <h2>A curious student who learns by building.</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <!-- LEFT COLUMN: photo + facts card -->
+                <div class="about-side reveal">
+                    <figure class="about-photo">
+                        <!-- About photo = images/profile.jpeg -->
+                        <img src="images/profile.jpeg" alt="Photo of Kian Curioso">
+                    </figure>
+
+                    <!-- EDIT: facts card. Add or remove rows freely -->
+                    <aside class="facts" aria-label="Quick facts">
+                        <dl>
+                            <div>
+                                <dt>Based in</dt>
+                                <dd>Your City, Country</dd>
+                            </div>
+                            <div>
+                                <dt>School</dt>
+                                <dd>Your University or College</dd>
+                            </div>
+                            <div>
+                                <dt>Course &amp; year</dt>
+                                <dd>BS Information Technology, 2nd year</dd>
+                            </div>
+                            <div>
+                                <dt>Expected graduation</dt>
+                                <dd>2028</dd>
+                            </div>
+                            <div>
+                                <dt>Interests</dt>
+                                <dd>Typography, plants, coffee, hiking</dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+
+                <!-- RIGHT COLUMN: four text blocks -->
+                <div class="about-text reveal">
+
+                    <!-- BLOCK 1: SELF-INTRODUCTION
+                         FORMAT: "Hi, I’m [full name], a [year level] [course] student at [school].
+                         I’m [what you want to become] who loves [what you enjoy].
+                         [One sentence about how you learn best.]" -->
+                    <div class="about-block">
+                        <h3>Self-introduction</h3>
+                        <p>
+                            Hi, I’m Kian Curioso, a second-year Information
+                            Technology student at Your University. I’m a
+                            front-end developer in the making who loves
+                            turning ideas into clean, responsive websites
+                            that feel simple to use. Learning by building is
+                            my favourite way to study, so most of my free
+                            time goes into small projects that turn what I
+                            learn in class into something I can see in the
+                            browser.
+                        </p>
+                    </div>
+
+                    <!-- BLOCK 2: MY STUDIES
+                         FORMAT: "I’m studying [subjects]. My favourite subjects are [..] because [..].
+                         School has taught me [skills]." -->
+                    <div class="about-block">
+                        <h3>My studies</h3>
+                        <p>
+                            At school I’m learning programming fundamentals,
+                            web development, databases and data structures.
+                            My favourite subjects are the ones where I get to
+                            build something, like web design and Java
+                            object-oriented programming. Group projects have
+                            taught me how to plan, share tasks, and give and
+                            receive feedback.
+                        </p>
+                    </div>
+
+                    <!-- BLOCK 3: BEYOND THE CLASSROOM
+                         FORMAT: "Outside class I [self-study or hobby]. I also enjoy [interest].
+                         I’m part of [club, org or community]." -->
+                    <div class="about-block">
+                        <h3>Beyond the classroom</h3>
+                        <p>
+                            Outside of class, I rebuild interfaces I admire to
+                            understand how they’re put together, then write
+                            down what I learned. I also sketch layouts,
+                            explore new tools, and follow tutorials until I
+                            can build the same thing without them. It keeps my
+                            skills sharp and helps me explain my work clearly
+                            to others.
+                        </p>
+                    </div>
+
+                    <!-- BLOCK 4: WHAT I'M AIMING FOR
+                         FORMAT: "I’m looking for [opportunity]. Within [time] I want to [goal].
+                         My long-term goal is [dream]." -->
+                    <div class="about-block">
+                        <h3>What I’m aiming for</h3>
+                        <p>
+                            I’m looking for an internship where I can learn
+                            from experienced developers, contribute to real
+                            projects, and grow into a confident front-end
+                            developer. After graduating, I’d like to build
+                            products that are fast, accessible and enjoyable
+                            to use.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- How I work: three short values -->
+            <div class="values">
+                <article class="value reveal">
+                    <h3>Clean, readable code</h3>
+                    <p>I name things clearly and keep components small, so the next person can follow along easily.</p>
+                </article>
+                <article class="value reveal">
+                    <h3>Accessible by default</h3>
+                    <p>Good contrast, keyboard-friendly navigation and semantic HTML from the very first line.</p>
+                </article>
+                <article class="value reveal">
+                    <h3>Always learning</h3>
+                    <p>I build one small project every month to practise something I haven’t tried before.</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- ======================= SKILLS ======================= -->
+        <section class="section skills" id="skills">
+            <div class="section-head">
+                <p class="kicker">Skills</p>
+                <h2>Tools I use to build for the web.</h2>
+                <p class="section-sub">Tap any skill to open its card with details, examples and my next goal.</p>
+            </div>
+
+            <!-- EDIT: SKILL BUTTONS. Each data-skill key must match an entry in skills-data.js -->
+            <div class="skills-grid">
+
+                <article class="skill-group reveal">
+                    <h3>Core languages</h3>
+
+                    <button class="skill-row skill-trigger" data-skill="html" aria-haspopup="dialog">
+                        <span class="skill-top"><span>HTML</span><span>Confident</span></span>
+                        <span class="meter"><span style="--level: 90%"></span></span>
+                    </button>
+
+                    <button class="skill-row skill-trigger" data-skill="css" aria-haspopup="dialog">
+                        <span class="skill-top"><span>CSS</span><span>Confident</span></span>
+                        <span class="meter"><span style="--level: 85%"></span></span>
+                    </button>
+
+                    <button class="skill-row skill-trigger" data-skill="javascript" aria-haspopup="dialog">
+                        <span class="skill-top"><span>JavaScript</span><span>Comfortable</span></span>
+                        <span class="meter"><span style="--level: 70%"></span></span>
+                    </button>
+                </article>
+
+                <article class="skill-group reveal">
+                    <h3>Tools &amp; workflow</h3>
+                    <ul class="chips">
+                        <li><button class="chip-btn" data-skill="git" aria-haspopup="dialog">Git &amp; GitHub</button></li>
+                        <li><button class="chip-btn" data-skill="vscode" aria-haspopup="dialog">VS Code</button></li>
+                        <li><button class="chip-btn" data-skill="figma" aria-haspopup="dialog">Figma</button></li>
+                        <li><button class="chip-btn" data-skill="responsive" aria-haspopup="dialog">Responsive design</button></li>
+                        <li><button class="chip-btn" data-skill="flexgrid" aria-haspopup="dialog">Flexbox &amp; Grid</button></li>
+                        <li><button class="chip-btn" data-skill="a11y" aria-haspopup="dialog">Accessibility basics</button></li>
+                        <li><button class="chip-btn" data-skill="devtools" aria-haspopup="dialog">Browser DevTools</button></li>
+                    </ul>
+                    <p class="skill-note">
+                        The everyday toolkit I reach for to design, build and debug a page from start to finish.
+                    </p>
+                </article>
+
+                <article class="skill-group reveal">
+                    <h3>Currently learning</h3>
+                    <ul class="chips chips-soft">
+                        <li><button class="chip-btn" data-skill="react" aria-haspopup="dialog">React</button></li>
+                        <li><button class="chip-btn" data-skill="typescript" aria-haspopup="dialog">TypeScript</button></li>
+                        <li><button class="chip-btn" data-skill="tailwind" aria-haspopup="dialog">Tailwind CSS</button></li>
+                        <li><button class="chip-btn" data-skill="performance" aria-haspopup="dialog">Web performance</button></li>
+                    </ul>
+                    <p class="skill-note">
+                        As a student, I set aside time every week to build something small with a new tool.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ======================= PROJECTS ======================= -->
+        <section class="section projects" id="projects">
+            <div class="section-head">
+                <p class="kicker">Projects</p>
+                <h2>Things I’ve built and practised on.</h2>
+                <p class="section-sub">Sample school and personal projects: replace the titles, text and links with your own.</p>
+            </div>
+
+            <div class="filters" role="group" aria-label="Filter projects">
+                <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter" data-filter="apps" aria-pressed="false">Web apps</button>
+                <button class="filter" data-filter="design" aria-pressed="false">UI &amp; design</button>
+                <button class="filter" data-filter="practice" aria-pressed="false">Practice</button>
+            </div>
+
+            <div class="project-grid">
+
+                <!--
+                    EDIT: PROJECT CARD TEMPLATE. Copy this whole block to add a project.
+                    data-category must be: apps | design | practice
+                    thumb color can be: thumb-moss | thumb-clay | thumb-sage | thumb-sand
+
+                    <article class="project-card reveal" data-category="apps">
+                        <div class="thumb thumb-moss" aria-hidden="true">
+                            <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                        </div>
+                        <div class="project-body">
+                            <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+                            <h3>Project name</h3>
+                            <p>One or two sentences: what it does and what you learned.</p>
+                            <div class="project-links">
+                                <a href="LIVE-DEMO-LINK">Live demo ↗</a>
+                                <a href="GITHUB-LINK">Source code ↗</a>
+                            </div>
+                        </div>
+                    </article>
+                -->
+
+                <article class="project-card reveal" data-category="apps">
+                    <div class="thumb thumb-moss" aria-hidden="true">
+                        <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                    </div>
+                    <div class="project-body">
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                        <h3>Weather Now</h3>
+                        <p>Search any city and see a clean five-day forecast, built with the fetch API and async JavaScript.</p>
+                        <div class="project-links">
+                            <a href="#">Live demo ↗</a>
+                            <a href="#">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="apps">
+                    <div class="thumb thumb-clay" aria-hidden="true">
+                        <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                    </div>
+                    <div class="project-body">
+                        <ul class="tags"><li>JavaScript</li><li>Local storage</li></ul>
+                        <h3>Taskly Board</h3>
+                        <p>A simple task board with add, complete and delete actions. Tasks are saved in the browser.</p>
+                        <div class="project-links">
+                            <a href="#">Live demo ↗</a>
+                            <a href="#">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="design">
+                    <div class="thumb thumb-sage" aria-hidden="true">
+                        <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                    </div>
+                    <div class="project-body">
+                        <ul class="tags"><li>CSS Grid</li><li>Flexbox</li><li>Responsive</li></ul>
+                        <h3>Greenleaf Landing Page</h3>
+                        <p>A responsive landing page for a fictional plant shop, designed mobile-first.</p>
+                        <div class="project-links">
+                            <a href="#">Live demo ↗</a>
+                            <a href="#">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="apps">
+                    <div class="thumb thumb-sand" aria-hidden="true">
+                        <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                    </div>
+                    <div class="project-body">
+                        <ul class="tags"><li>JavaScript</li><li>API</li></ul>
+                        <h3>Recipe Finder</h3>
+                        <p>Find recipes by ingredient with filters and a saved-favourites list.</p>
+                        <div class="project-links">
+                            <a href="#">Live demo ↗</a>
+                            <a href="#">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="design">
+                    <div class="thumb thumb-moss" aria-hidden="true">
+                        <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                    </div>
+                    <div class="project-body">
+                        <ul class="tags"><li>Figma</li><li>HTML</li><li>CSS</li></ul>
+                        <h3>Blog Reading Experience</h3>
+                        <p>A Figma design turned into code, focused on comfortable typography and accessible contrast.</p>
+                        <div class="project-links">
+                            <a href="#">Live demo ↗</a>
+                            <a href="#">Case study ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal" data-category="practice">
+                    <div class="thumb thumb-clay" aria-hidden="true">
+                        <span class="t-circle"></span><span class="t-bar"></span><span class="t-bar short"></span>
+                    </div>
+                    <div class="project-body">
+                        <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
+                        <h3>Mini Games Collection</h3>
+                        <p>A memory card game, tic-tac-toe and a quiz: practice for logic, events and the DOM.</p>
+                        <div class="project-links">
+                            <a href="#">Live demo ↗</a>
+                            <a href="#">Source code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ======================= CONTACT ======================= -->
+        <section class="section contact" id="contact">
+            <div class="contact-inner reveal">
+                <p class="kicker">Contact</p>
+                <h2>Let’s build something good together.</h2>
+                <p class="contact-text">
+                    Have an internship, a project idea, or just want to say hi?
+                    My inbox is open.
+                </p>
+
+                <!-- EDIT: three info cards (title + short line) -->
+                <div class="contact-info">
+                    <div>
+                        <h3>Open to</h3>
+                        <p>Internships, student projects and freelance work</p>
+                    </div>
+                    <div>
+                        <h3>Response time</h3>
+                        <p>I usually reply within one to two days</p>
+                    </div>
+                    <div>
+                        <h3>Working style</h3>
+                        <p>Happy to work remotely or on-site</p>
+                    </div>
+                </div>
+
+                <!-- EDIT: your email -->
+                <a href="mailto:kian.curioso@example.com" class="btn btn-primary">kian.curioso@example.com</a>
+
+                <!-- EDIT: replace YOUR_USERNAME in each link -->
+                <ul class="social-links">
+                    <li><a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                    <li><a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                    <li><a href="https://instagram.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ======================= SKILL POP-UP CARD =======================
+         One shared card. java.js fills it with the details of the skill you click. -->
+    <dialog class="skill-dialog" id="skill-dialog" aria-labelledby="skill-title">
+        <div class="sd-inner">
+            <div class="sd-top">
+                <span class="sd-badge" id="skill-badge" aria-hidden="true"></span>
+                <div>
+                    <p class="sd-cat" id="skill-cat"></p>
+                    <h3 id="skill-title"></h3>
+                </div>
+                <button class="sd-close" data-close aria-label="Close skill card">×</button>
+            </div>
+
+            <div class="sd-body">
+                <div class="sd-level">
+                    <div class="skill-top"><span>My level</span><span id="skill-level"></span></div>
+                    <div class="meter"><span id="skill-meter"></span></div>
+                </div>
+
+                <p class="sd-summary" id="skill-summary"></p>
+
+                <h4>What I use it for</h4>
+                <ul class="sd-uses" id="skill-uses"></ul>
+
+                <h4>Where I’ve used it</h4>
+                <ul class="tags" id="skill-projects"></ul>
+
+                <h4>My next goal</h4>
+                <p id="skill-next"></p>
+            </div>
+        </div>
+    </dialog>
+
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer class="site-footer">
+        <p>© <span id="year">2026</span> Kian Curioso. All rights reserved.</p>
+        <p>Designed and built by hand with HTML, CSS and JavaScript.</p>
+        <a href="#top" class="to-top">Back to top ↑</a>
+    </footer>
+
+    <!-- skills-data.js holds the pop-up text (skillDetails); it must load BEFORE java.js -->
+    <script src="skills-data.js"></script>
+    <script src="java.js"></script>
+</body>
+
+</html>
